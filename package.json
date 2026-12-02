@@ -46,6 +46,6 @@
     "@vercel/speed-insights": "^2.1.0"
   },
   "overrides": {
-    "minimatch@>=7": "11.0.5"
+    "minimatch@>=7": "11.0.10"
   }
 }
